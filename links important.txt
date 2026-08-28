@@ -1,0 +1,13 @@
+SVG Background
+
+https://www.svgbackgrounds.com/set/free-svg-backgrounds-and-patterns/
+
+
+Api Url
+
+https://opentdb.com/api_config.php
+
+
+Css animation
+
+https://animate.style/
